@@ -1,0 +1,10 @@
+
+config udpxy
+	option bind 'br-lan'
+	option port '4020'
+	option source 'lan1'
+	option max_clients '20'
+	option respawn '1'
+	option status '1'
+	option disabled '1'
+
